@@ -281,23 +281,15 @@ The waveform confirms that reset and enable control the output and that the outp
 
 ### Simulation Console
 
-![Simulation Output](screenshots/simulation-output.png)
+![Simulation Output](screenshots/01_simulation_results.png.png)
 
 ### Waveform Analysis
 
-![Waveform Analysis](screenshots/waveform-analysis.png)
+![Waveform Analysis](screenshots/03_waveform.png.png)
 
-### Normal Input Validation
+### Validation Results
 
-![Normal Input](screenshots/normal-case.png)
-
-### Missing Input Validation
-
-![Missing Input](screenshots/missing-input-case.png)
-
-### Constraint Violation Validation
-
-![Constraint Violation](screenshots/constraint-violation-case.png)
+![Validation Result](screenshots/02_validation_results.png.png)
 
 ## Dataset and Result Documentation
 
