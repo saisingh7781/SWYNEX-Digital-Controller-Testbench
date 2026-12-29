@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+case_id,T01,Synthetic identifier; preserve as text
+reset,0,Active-high reset; binary value
+enable,0,Controller enable; binary value
+input_a,0,First logic input; binary value
+input_b,0,Second logic input; binary value
+expected_output,0,Expected controller output; binary value
