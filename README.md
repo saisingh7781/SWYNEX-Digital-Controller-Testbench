@@ -37,11 +37,9 @@ SWYNEX-Digital-Controller-Testbench/
 ├── README.md
 │
 └── screenshots/
-    ├── simulation-output.png
-    ├── waveform-analysis.png
-    ├── normal-case.png
-    ├── missing-input-case.png
-    └── constraint-violation-case.png
+    ├── 01_simulation_results.png.png
+    ├── 03_waveform.png.png
+    ├── 02_validation_results.png.png
 ```
 
 ## Digital Controller Design
@@ -281,15 +279,15 @@ The waveform confirms that reset and enable control the output and that the outp
 
 ### Simulation Console
 
-![Simulation Output](screenshots/01_simulation_results.png)
+![Simulation Output](screenshots/01_simulation_results.png.png)
 
 ### Waveform Analysis
 
-![Waveform Analysis](screenshots/03_waveform.png)
+![Waveform Analysis](screenshots/03_waveform.png.png)
 
 ### Validation Results
 
-![Validation Result](screenshots/02_validation_results.png)
+![Validation Result](screenshots/02_validation_results.png.png)
 
 ## Dataset and Result Documentation
 
