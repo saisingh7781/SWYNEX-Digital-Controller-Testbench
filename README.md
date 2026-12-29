@@ -281,15 +281,15 @@ The waveform confirms that reset and enable control the output and that the outp
 
 ### Simulation Console
 
-![Simulation Output](screenshots/01_simulation_results.png.png)
+![Simulation Output](screenshots/01_simulation_results.png)
 
 ### Waveform Analysis
 
-![Waveform Analysis](screenshots/03_waveform.png.png)
+![Waveform Analysis](screenshots/03_waveform.png)
 
 ### Validation Results
 
-![Validation Result](screenshots/02_validation_results.png.png)
+![Validation Result](screenshots/02_validation_results.png)
 
 ## Dataset and Result Documentation
 
